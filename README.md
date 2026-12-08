@@ -11,9 +11,12 @@ As a technology enthusiast focused on DevOps Engineering, Cloud Engineering, and
 ## 🛠️ TECH STACK & TOOLS
 ### 🐧 Operating Systems & Scripting
 Tools for server administration, automation, system management, and troubleshooting.
+<p>
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+</p>
+
 
 ### 🔄 Version Control & CI/CD
 
