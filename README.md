@@ -1,3 +1,17 @@
+<p align="center">
+  <img src="assets/github-banner.png"
+       width="100%"
+       alt="Fortune Obumkelu - DevOps Engineer | Cloud Engineer | Cloud Security">
+</p>
+
+
+
+
+
+
+
+
+
 ## Hi there 👋
 
 <!--
