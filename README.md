@@ -4,9 +4,9 @@
        alt="Fortune Obumkelu - DevOps Engineer | Cloud Engineer | Cloud Security">
 </p>
 
-<p>👨‍💻 ABOUT ME
+👨‍💻 ABOUT ME
 As a technology enthusiast focused on DevOps Engineering, Cloud Engineering, and Cloud Security. I'm passionate about building, automating, deploying, and securing reliable systems.
-</p>
+
 
 
 
